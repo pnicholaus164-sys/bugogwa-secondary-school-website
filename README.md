@@ -79,6 +79,11 @@ GitHub Repository:
 
 https://github.com/pnicholaus164-sys/bugogwa-secondary-school-website
 
+## Project Documentation
+
+- [Project Data – Google Sheets]https://docs.google.com/spreadsheets/d/1d3q1qjFkBDxeWb1oN48yms1UJL-xRcOk-Z8TrfoQjV8/edit?usp=sharing
+- [Project Gantt Chart]https://docs.google.com/spreadsheets/d/1gqyURYHMoOifnWqR-z6JRs44zuQr-d7e5YtBSbUOGPU/edit?usp=sharing
+
 ## 8. Student Registration System
 
 The website contains a student registration form that collects:
